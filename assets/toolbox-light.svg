@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" width="840" height="430" role="img" aria-label="Toolbox. agents: Claude Code, plugins · subagents · skills · hooks, Microsoft Agent Framework, Azure AI Foundry, LangGraph, LangChain, MCP, M365 Agents SDK. retrieval: Azure AI Search, hybrid BM25 + vector, semantic rerank, Document Intelligence, Neo4j, ChromaDB, Qdrant, FAISS. models: Azure OpenAI, Claude, Gemini, Mistral-7B LoRA, Whisper. platform: Python, FastAPI, TypeScript, Node.js, Angular, Azure Functions, Container Apps, Cosmos DB, SQLite, Docker. quality · ops: test-first agents, deterministic gates, OpenTelemetry, Prometheus, Loki, Grafana, Azure DevOps, GitHub Actions">
+<title>Toolbox. agents: Claude Code, plugins · subagents · skills · hooks, Microsoft Agent Framework, Azure AI Foundry, LangGraph, LangChain, MCP, M365 Agents SDK. retrieval: Azure AI Search, hybrid BM25 + vector, semantic rerank, Document Intelligence, Neo4j, ChromaDB, Qdrant, FAISS. models: Azure OpenAI, Claude, Gemini, Mistral-7B LoRA, Whisper. platform: Python, FastAPI, TypeScript, Node.js, Angular, Azure Functions, Container Apps, Cosmos DB, SQLite, Docker. quality · ops: test-first agents, deterministic gates, OpenTelemetry, Prometheus, Loki, Grafana, Azure DevOps, GitHub Actions</title>
+<defs><style>svg{--ink:#11151c;--ink2:#3b4352;--muted:#5f6879;--faint:#c9ced8;--rule:rgba(17,21,28,0.13);--well:rgba(17,21,28,0.025);--dot:rgba(17,21,28,0.08);--card:#f7f8fa;--hotsoft:rgba(224,70,31,0.14);--accent:#3347d1;--hot:#e0461f;--hotglow:rgba(224,70,31,0.45);--accentsoft:rgba(51,71,209,0.09)}
+@font-face{font-family:'JetBrains Mono m';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}
+.f-m{font-family:'JetBrains Mono m',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-style:normal;font-weight:400}
+@font-face{font-family:'JetBrains Mono mb';font-style:normal;font-weight:600;src:url(data:font/woff2;base64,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) format('woff2')}
+.f-mb{font-family:'JetBrains Mono mb',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-style:normal;font-weight:600}
+
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.15}}
+.blink{animation:blink 1.4s steps(1) infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{stroke-dasharray:5 5;animation:flow .8s linear infinite}
+@keyframes draw{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+</defs>
+<rect x="1" y="1" width="838" height="428" rx="16" fill="var(--well)" stroke="var(--rule)"/>
+<g class="up" style="animation-delay:0.0s">
+<path d="M32 36.5 L35.5 40.0 L32 43.5 L28.5 40.0 Z" fill="var(--hot)"/>
+<text x="44.0" y="44.5" class="f-mb" font-size="12.5" fill="var(--ink)">agents</text>
+<rect x="178.0" y="26" width="103.2" height="28" rx="14.0" fill="var(--accentsoft)" stroke="var(--accent)" stroke-width="1.2"/>
+<text x="229.6" y="44.5" class="f-m" font-size="12" fill="var(--ink)" text-anchor="middle">Claude Code</text>
+<rect x="289.2" y="26" width="283.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="430.8" y="44.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">plugins · subagents · skills · hooks</text>
+<rect x="580.4" y="26" width="204.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="682.4" y="44.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Microsoft Agent Framework</text>
+<rect x="178.0" y="62" width="139.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="247.6" y="80.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Azure AI Foundry</text>
+<rect x="325.2" y="62" width="88.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="369.6" y="80.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">LangGraph</text>
+<rect x="422.0" y="62" width="88.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="466.4" y="80.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">LangChain</text>
+<rect x="518.8" y="62" width="45.6" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="541.6" y="80.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">MCP</text>
+<rect x="572.4" y="62" width="132.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="638.4" y="80.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">M365 Agents SDK</text>
+</g>
+<line x1="28" y1="101.0" x2="812" y2="101.0" stroke="var(--rule)" stroke-dasharray="2 5"/>
+<g class="up" style="animation-delay:0.1s">
+<path d="M32 122.5 L35.5 126.0 L32 129.5 L28.5 126.0 Z" fill="var(--hot)"/>
+<text x="44.0" y="130.5" class="f-mb" font-size="12.5" fill="var(--ink)">retrieval</text>
+<rect x="178.0" y="112" width="132.0" height="28" rx="14.0" fill="var(--accentsoft)" stroke="var(--accent)" stroke-width="1.2"/>
+<text x="244.0" y="130.5" class="f-m" font-size="12" fill="var(--ink)" text-anchor="middle">Azure AI Search</text>
+<rect x="318.0" y="112" width="168.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="402.0" y="130.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">hybrid BM25 + vector</text>
+<rect x="494.0" y="112" width="132.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="560.0" y="130.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">semantic rerank</text>
+<rect x="634.0" y="112" width="175.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="721.6" y="130.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Document Intelligence</text>
+<rect x="178.0" y="148" width="60.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="208.0" y="166.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Neo4j</text>
+<rect x="246.0" y="148" width="81.6" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="286.8" y="166.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">ChromaDB</text>
+<rect x="335.6" y="148" width="67.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="369.2" y="166.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Qdrant</text>
+<rect x="410.8" y="148" width="60.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="440.8" y="166.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">FAISS</text>
+</g>
+<line x1="28" y1="187.0" x2="812" y2="187.0" stroke="var(--rule)" stroke-dasharray="2 5"/>
+<g class="up" style="animation-delay:0.2s">
+<path d="M32 208.5 L35.5 212.0 L32 215.5 L28.5 212.0 Z" fill="var(--hot)"/>
+<text x="44.0" y="216.5" class="f-mb" font-size="12.5" fill="var(--ink)">models</text>
+<rect x="178.0" y="198" width="110.4" height="28" rx="14.0" fill="var(--accentsoft)" stroke="var(--accent)" stroke-width="1.2"/>
+<text x="233.2" y="216.5" class="f-m" font-size="12" fill="var(--ink)" text-anchor="middle">Azure OpenAI</text>
+<rect x="296.4" y="198" width="67.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="330.0" y="216.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Claude</text>
+<rect x="371.6" y="198" width="67.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="405.2" y="216.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Gemini</text>
+<rect x="446.8" y="198" width="132.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="512.8" y="216.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Mistral-7B LoRA</text>
+<rect x="586.8" y="198" width="74.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="624.0" y="216.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Whisper</text>
+</g>
+<line x1="28" y1="237.0" x2="812" y2="237.0" stroke="var(--rule)" stroke-dasharray="2 5"/>
+<g class="up" style="animation-delay:0.3s">
+<path d="M32 258.5 L35.5 262.0 L32 265.5 L28.5 262.0 Z" fill="var(--hot)"/>
+<text x="44.0" y="266.5" class="f-mb" font-size="12.5" fill="var(--ink)">platform</text>
+<rect x="178.0" y="248" width="67.2" height="28" rx="14.0" fill="var(--accentsoft)" stroke="var(--accent)" stroke-width="1.2"/>
+<text x="211.6" y="266.5" class="f-m" font-size="12" fill="var(--ink)" text-anchor="middle">Python</text>
+<rect x="253.2" y="248" width="74.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="290.4" y="266.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">FastAPI</text>
+<rect x="335.6" y="248" width="96.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="383.6" y="266.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">TypeScript</text>
+<rect x="439.6" y="248" width="74.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="476.8" y="266.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Node.js</text>
+<rect x="522.0" y="248" width="74.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="559.2" y="266.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Angular</text>
+<rect x="604.4" y="248" width="132.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="670.4" y="266.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Azure Functions</text>
+<rect x="178.0" y="284" width="124.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="240.4" y="302.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Container Apps</text>
+<rect x="310.8" y="284" width="88.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="355.2" y="302.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Cosmos DB</text>
+<rect x="407.6" y="284" width="67.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="441.2" y="302.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">SQLite</text>
+<rect x="482.8" y="284" width="67.2" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="516.4" y="302.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Docker</text>
+</g>
+<line x1="28" y1="323.0" x2="812" y2="323.0" stroke="var(--rule)" stroke-dasharray="2 5"/>
+<g class="up" style="animation-delay:0.4s">
+<path d="M32 344.5 L35.5 348.0 L32 351.5 L28.5 348.0 Z" fill="var(--hot)"/>
+<text x="44.0" y="352.5" class="f-mb" font-size="12.5" fill="var(--ink)">quality · ops</text>
+<rect x="178.0" y="334" width="146.4" height="28" rx="14.0" fill="var(--accentsoft)" stroke="var(--accent)" stroke-width="1.2"/>
+<text x="251.2" y="352.5" class="f-m" font-size="12" fill="var(--ink)" text-anchor="middle">test-first agents</text>
+<rect x="332.4" y="334" width="160.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="412.8" y="352.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">deterministic gates</text>
+<rect x="501.2" y="334" width="117.6" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="560.0" y="352.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">OpenTelemetry</text>
+<rect x="626.8" y="334" width="96.0" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="674.8" y="352.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Prometheus</text>
+<rect x="730.8" y="334" width="52.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="757.2" y="352.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Loki</text>
+<rect x="178.0" y="370" width="74.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="215.2" y="388.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Grafana</text>
+<rect x="260.4" y="370" width="110.4" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="315.6" y="388.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">Azure DevOps</text>
+<rect x="378.8" y="370" width="124.8" height="28" rx="14.0" fill="var(--well)" stroke="var(--rule)" stroke-width="1.2"/>
+<text x="441.2" y="388.5" class="f-m" font-size="12" fill="var(--ink2)" text-anchor="middle">GitHub Actions</text>
+</g>
+</svg>
